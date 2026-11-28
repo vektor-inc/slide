@@ -47,15 +47,16 @@ _paginate: false
 <div><img src="images/1_profile.png" alt="" style="width:30vw" /></div>
 </div>
 
+<!--
 - 開発はほぼAIで構築
 - なるべく楽に効率よく開発できるように日々改善
-
+-->
 ---
 
-## VK Orchestrator
+## 普段は自作のADEで開発
 
-全自動並列AI駆動開発システムを自作し、
-実際の開発に使っています。
+自作の全自動並列AI駆動開発システム VK Orchestrator で
+普段開発しています。
 
 処理対象として登録した GitHub issue を自動で拾い、
 
@@ -163,8 +164,6 @@ AI に守ってもらう共通の基準。
 例 : プルリクエストを出すスキル（ざっくり）
 
 - ブランチを切って
-- rules/change-title.md に沿ったコミットタイトルで
-  変更をコミットして
 - rules/change-title.md に沿ったPRタイトルで
 - rules/pr-description.md に沿った PR 本文で
 - rules/changelog.md に沿って readme.txt の 
