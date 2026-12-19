@@ -155,8 +155,11 @@ m9っ・ｗ・）b
 </div>
 
 ---
-<div style="font-size:54px;font-weight:bold;text-align:center;" >デモします
+<div style="font-size:64px;font-weight:bold;text-align:center;margin-bottom:50px" >デモします
 </div>
+
+
+https://www.vektor-inc.co.jp/service/wordpress-plugins/vk-ai-connector/
 
 ---
 
