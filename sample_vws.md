@@ -10,9 +10,9 @@ _paginate: false
 -->
 <link href="./themes/vk-slide/fontawesome-free/css/all.css" rel="stylesheet">
 
-# AI時代に最低限<br>知っておきたい<br>GitHub入門
+# Aみんなどうしてる？<br> WordPress での AI 活用
 
-VWSオンライン勉強会 #50
+VWSオンライン勉強会 #54
 
 石川栄和@Vektor,Inc.
 
@@ -141,7 +141,7 @@ WordPressを指定してステージング環境の作成や
 ## 本日の内容
 
 * ご挨拶・その他お知らせ（約10分）
-* 本編（約60分）
+* 本編（約40分）
 * 質疑応答（〜20分程度）
 
 <!-- * 懇親会・ユーザーフィードバック会 -->
