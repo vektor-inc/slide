@@ -2,7 +2,7 @@
 // var pkg = JSON.parse(fs.readFileSync('./package.json'));
 var gulp = require('gulp');
 // sass compiler
-var sass = require('gulp-sass');
+var sass = require('gulp-sass')(require('sass'));
 // ファイル結合
 var concat = require("gulp-concat");
 
@@ -10,17 +10,20 @@ const aliases = require('gulp-style-aliases')
 
 // error handling
 // var plumber = require('gulp-plumber');
-gulp.task('sass', function(done) {
-	gulp.src('./theme/_scss/*.scss')
+gulp.task('sass', function() {
+	return gulp.src('./theme/_scss/*.scss')
 		.pipe(aliases({
 			"@bootstrap": "./node_modules/bootstrap/scss"
 		}))
 		// .pipe(aliases({
 		// 	"@fontawesome": "./node_modules/@fontawesome/fontawesome-free"
 		// }))
-        .pipe(sass())
+        .pipe(sass({
+			// Bootstrap 4 由来の非推奨警告は抑制する
+			quietDeps: true,
+			silenceDeprecations: ['import', 'legacy-js-api']
+		}).on('error', sass.logError))
 		.pipe(gulp.dest('./theme/css/'));
-		done();
 });
 
 gulp.task("marge_css", function(done) {
